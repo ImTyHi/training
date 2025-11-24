@@ -3,7 +3,7 @@ import './App.css'
 
 function App() {
   const [inputText, setInputText] = useState('HELLO')
-
+ 
   // Simple ASCII art generator function
   const generateAsciiArt = (text) => {
     const asciiMap = {
